@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Онлайн-магазин книг - широкий ассортимент художественной, научной и детской литературы">
+    <meta name="keywords" content="книги, магазин, литература, купить книги онлайн">
+    <meta name="author" content="BookStore">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#2c1810">
+    <meta property="og:title" content="BookStore - Главная страница | Онлайн-магазин книг">
+    <meta property="og:description" content="Онлайн-магазин книг - широкий ассортимент художественной, научной и детской литературы">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/placeholder-book.jpg">
+    <title>BookStore - Главная страница | Онлайн-магазин книг</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">📚 BookStore</a></h1>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><button class="mobile-toggle-btn" id="mobileToggle" onclick="toggleMobileView()">📱 Мобильная версия</button></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Поиск книг...">
+                        <button type="button" id="searchBtn">🔍</button>
+                    </div>
+                    <div class="cart">
+                        <a href="cart.html" class="cart-link">
+                            🛒 Корзина <span id="cartCount" class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Добро пожаловать в BookStore</h2>
+                    <p>Откройте мир знаний с нашим широким ассортиментом книг</p>
+                    <a href="catalog.html" class="btn btn-primary">Перейти к каталогу</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Books Section -->
+        <section class="featured-books">
+            <div class="container">
+                <h2>Рекомендуемые книги</h2>
+                <div class="books-grid" id="featuredBooks">
+                    <!-- Книги будут загружены через JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories">
+            <div class="container">
+                <h2>Категории книг</h2>
+                <div class="categories-grid">
+                    <a href="catalog.html?category=fiction" class="category-card">
+                        <div class="category-icon">📖</div>
+                        <h3>Художественная литература</h3>
+                        <p>Классика и современная проза</p>
+                    </a>
+                    <a href="catalog.html?category=science" class="category-card">
+                        <div class="category-icon">🔬</div>
+                        <h3>Научная литература</h3>
+                        <p>Технические и научные издания</p>
+                    </a>
+                    <a href="catalog.html?category=children" class="category-card">
+                        <div class="category-icon">🧸</div>
+                        <h3>Детские книги</h3>
+                        <p>Книги для детей всех возрастов</p>
+                    </a>
+                    <a href="catalog.html?category=business" class="category-card">
+                        <div class="category-icon">💼</div>
+                        <h3>Бизнес и саморазвитие</h3>
+                        <p>Карьера, лидерство, мотивация</p>
+                    </a>
+                    <a href="catalog.html?category=fantasy" class="category-card">
+                        <div class="category-icon">🧙</div>
+                        <h3>Фэнтези</h3>
+                        <p>Мифы, магия, приключения</p>
+                    </a>
+                    <a href="catalog.html?category=detective" class="category-card">
+                        <div class="category-icon">🔍</div>
+                        <h3>Детективы</h3>
+                        <p>Загадки и расследования</p>
+                    </a>
+                    <a href="catalog.html?category=romance" class="category-card">
+                        <div class="category-icon">💕</div>
+                        <h3>Романтика</h3>
+                        <p>Любовные романы</p>
+                    </a>
+                    <a href="catalog.html?category=horror" class="category-card">
+                        <div class="category-icon">👻</div>
+                        <h3>Ужасы</h3>
+                        <p>Триллеры и мистика</p>
+                    </a>
+                    <a href="catalog.html?category=history" class="category-card">
+                        <div class="category-icon">📜</div>
+                        <h3>История</h3>
+                        <p>Исторические произведения</p>
+                    </a>
+                    <a href="catalog.html?category=cooking" class="category-card">
+                        <div class="category-icon">👨‍🍳</div>
+                        <h3>Кулинария</h3>
+                        <p>Рецепты и кулинарные книги</p>
+                    </a>
+                    <a href="catalog.html?category=health" class="category-card">
+                        <div class="category-icon">❤️</div>
+                        <h3>Здоровье</h3>
+                        <p>Здоровый образ жизни</p>
+                    </a>
+                    <a href="catalog.html?category=comics" class="category-card">
+                        <div class="category-icon">🗯️</div>
+                        <h3>Комиксы</h3>
+                        <p>Графические романы</p>
+                    </a>
+                    <a href="catalog.html?category=travel" class="category-card">
+                        <div class="category-icon">✈️</div>
+                        <h3>Путешествия</h3>
+                        <p>Гид по странам и городам</p>
+                    </a>
+                    <a href="catalog.html?category=poetry" class="category-card">
+                        <div class="category-icon">✍️</div>
+                        <h3>Поэзия</h3>
+                        <p>Стихи и поэтические сборники</p>
+                    </a>
+                    <a href="catalog.html?category=biography" class="category-card">
+                        <div class="category-icon">👤</div>
+                        <h3>Биографии</h3>
+                        <p>Истории известных людей</p>
+                    </a>
+                    <a href="catalog.html?category=religion" class="category-card">
+                        <div class="category-icon">☪️</div>
+                        <h3>Религия</h3>
+                        <p>Духовная литература</p>
+                    </a>
+                    <a href="catalog.html?category=sports" class="category-card">
+                        <div class="category-icon">⚽</div>
+                        <h3>Спорт</h3>
+                        <p>Спортивная литература</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Подпишитесь на новости</h2>
+                <p>Получайте информацию о новых поступлениях и скидках</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit" class="btn btn-secondary">Подписаться</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BookStore</h3>
+                    <p>Ваш надежный партнер в мире книг</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 info@bookstore.ru</p>
+                    <p>📞 +7 (953)-800-56-37</p>
+                    <p>📍 Новосибирск, ул. Книжная, 1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BookStore. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-storage-compat.js"></script>
+
+<!-- Your Firebase config -->
+<script src="js/firebase-config.js"></script>
+
+<!-- Mobile toggle script -->
+<script>
+function toggleMobileView() {
+    document.body.classList.toggle('mobile-mode');
+    const btn = document.getElementById('mobileToggle');
+    if (document.body.classList.contains('mobile-mode')) {
+        btn.textContent = '💻 Полная версия';
+    } else {
+        btn.textContent = '📱 Мобильная версия';
+    }
+}
+</script>
+</body>
+</html>

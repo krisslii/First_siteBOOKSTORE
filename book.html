@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Детальная информация о книге - описание, цена, отзывы">
+    <meta name="keywords" content="книга, описание, купить книгу">
+    <meta name="author" content="BookStore">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#2c1810">
+    <title id="bookTitle">Книга | BookStore</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">📚 BookStore</a></h1>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><button class="mobile-toggle-btn" id="mobileToggle" onclick="toggleMobileView()">📱 Мобильная версия</button></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Поиск книг...">
+                        <button type="button" id="searchBtn">🔍</button>
+                    </div>
+                    <div class="cart">
+                        <a href="cart.html" class="cart-link">
+                            🛒 Корзина <span id="cartCount" class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Breadcrumbs -->
+        <nav class="breadcrumbs">
+            <div class="container">
+                <ol id="bookBreadcrumbs">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li class="current">Книга</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- Book Details Section -->
+        <section class="book-details">
+            <div class="container">
+                <div class="book-detail-content">
+                    <div class="book-image">
+                        <img id="bookImage" src="images/placeholder-book.jpg" alt="Обложка книги">
+                    </div>
+                    <div class="book-info">
+                        <h1 id="bookName">Название книги</h1>
+                        <div class="book-meta">
+                            <p><strong>Автор:</strong> <span id="bookAuthor">Автор</span></p>
+                            <p><strong>Жанр:</strong> <span id="bookGenre">Жанр</span></p>
+                            <p><strong>Год издания:</strong> <span id="bookYear">2024</span></p>
+                            <p><strong>ISBN:</strong> <span id="bookISBN">978-5-00000-000-0</span></p>
+                        </div>
+                        <div class="book-price">
+                            <span class="price" id="bookPrice">0 руб.</span>
+                            <span class="availability" id="bookAvailability">В наличии</span>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-primary" id="addToCartBtn">Добавить в корзину</button>
+                            <button class="btn btn-secondary" id="addToWishlistBtn">В избранное</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Description -->
+                <div class="book-description">
+                    <h2>Описание</h2>
+                    <p id="bookDescription">Описание книги будет загружено...</p>
+                </div>
+
+                <!-- Reviews Section -->
+                <div class="book-reviews">
+                    <h2>Отзывы</h2>
+                    <div class="reviews-list" id="reviewsList">
+                        <div class="review">
+                            <div class="review-header">
+                                <span class="reviewer-name">Анна Иванова</span>
+                                <div class="review-rating">★★★★★</div>
+                                <span class="review-date">15.09.2024</span>
+                            </div>
+                            <p class="review-text">Отличная книга! Очень понравилась, рекомендую всем.</p>
+                        </div>
+                        <div class="review">
+                            <div class="review-header">
+                                <span class="reviewer-name">Петр Петров</span>
+                                <div class="review-rating">★★★★☆</div>
+                                <span class="review-date">10.09.2024</span>
+                            </div>
+                            <p class="review-text">Хорошая книга, но есть моменты, которые можно было бы улучшить.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Similar Books -->
+                <div class="similar-books">
+                    <h2>Похожие книги</h2>
+                    <div class="books-grid" id="similarBooks">
+                        <!-- Похожие книги будут загружены через JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BookStore</h3>
+                    <p>Ваш надежный партнер в мире книг</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 info@bookstore.ru</p>
+                    <p>📞 +7 (953)-800-56-37</p>
+                    <p>📍 Новосибирск, ул. Книжная, 1</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BookStore. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-storage-compat.js"></script>
+
+<!-- Your Firebase config -->
+<script src="js/firebase-config.js"></script>
+
+<!-- Mobile toggle script -->
+<script>
+function toggleMobileView() {
+    document.body.classList.toggle('mobile-mode');
+    const btn = document.getElementById('mobileToggle');
+    if (document.body.classList.contains('mobile-mode')) {
+        btn.textContent = '💻 Полная версия';
+    } else {
+        btn.textContent = '📱 Мобильная версия';
+    }
+}
+</script>
+</body>
+</html>
